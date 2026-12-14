@@ -1,0 +1,10 @@
+# Lake dependencies and generated Lean artifacts
+.lake/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+
+# Python bytecode
+__pycache__/
+*.py[cod]
